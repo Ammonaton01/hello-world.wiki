@@ -1,1 +1,5 @@
-Welcome to the hello-world wiki!
+How to consume this project
+
+docker build -t friendlyhello .
+
+
